@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+div{
+    width: 50%;
+    background-color: black;
+    align-content: space-between;
+    margin: 2px 300px;
+    
+}
+div nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    }
+    div nav ul li{
+        font-size: 20px;
+    }
+    div nav ul li a{
+        text-decoration: none;
+        padding: 3px 15px;
+        display: inline-block;
+        color: aliceblue;
+        transition: 0.2s;
+    }
+    div nav ul li a:hover{
+        background-color: rgb(129, 50, 50);
+        color: aliceblue;
+    }
